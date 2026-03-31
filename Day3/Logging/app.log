@@ -1,0 +1,5 @@
+2026-03-31 16:30:50,247 - DEBUG - This is a debug message
+2026-03-31 16:30:50,248 - INFO - Application started
+2026-03-31 16:30:50,248 - WARNING - This is a warning
+2026-03-31 16:30:50,248 - ERROR - An error occurred
+2026-03-31 16:30:50,248 - CRITICAL - Critical issue!
